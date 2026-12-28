@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pypdf
+google-genai>=2.33,<3
+httpx
+python-dotenv
+sentence-transformers
+langgraph
